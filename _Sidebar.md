@@ -15,6 +15,10 @@
 * Demonstrative Examples
     * [Quick walk-through example](Quick-walk-through-example)
     * [Evidence of cases known in the press](Evidence-of-cases-known-in-the-press)
+    * [Analysis of interesting mutations](Analysis-of-interesting-mutations)
+    * [Co-occurrence of mutations](Co-occurrence-of-mutations)
+    * [Different viral species](Different-viral-species)
 * [What we support](What-we-support)
+* [External software](External-software)
 
 
