@@ -5,7 +5,7 @@
     * [Choose pre-defined projects](Available-projects)
     * [Session Management](Session-management)
     * [Specification for external services](http://genomic.elet.polimi.it/viruslab/static/#!/specification)
-* [VirusViz home page](VirusViz-home-page)
+* [VirusLab home page](VirusLab-home-page)
     * [Groups](Groups)
         * [Knowledge Base](Knowledge-base)
     * [Population](Population)
