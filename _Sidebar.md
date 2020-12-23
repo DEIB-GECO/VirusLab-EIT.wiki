@@ -4,7 +4,7 @@
     * [Input from ViruSurf](Input-from-ViruSurf)
     * [Choose pre-defined projects](Available-projects)
     * [Session Management](Session-management)
-    * [Specification for external services](http://genomic.elet.polimi.it/virusviz/static/#!/specification)
+    * [Specification for external services](http://genomic.elet.polimi.it/viruslab/static/#!/specification)
 * [VirusViz home page](VirusViz-home-page)
     * [Groups](Groups)
         * [Knowledge Base](Knowledge-base)
@@ -15,9 +15,6 @@
 * Demonstrative Examples
     * [Quick walk-through example](Quick-walk-through-example)
     * [Evidence of cases known in the press](Evidence-of-cases-known-in-the-press)
-    * [Analysis of interesting mutations](Analysis-of-interesting-mutations)
-    * [Co-occurrence of mutations](Co-occurrence-of-mutations)
-    * [Different viral species](Different-viral-species)
 * [What we support](What-we-support)
 * [External software](External-software)
 
