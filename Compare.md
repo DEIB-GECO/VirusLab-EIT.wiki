@@ -9,9 +9,9 @@ As in the previous screen, also here the user is given the possibility to highli
 In the figure below we show an example use of this screen, employing the amino acid working mode, comparing tracks based on the ‘Country’ metadata, therefore listing European countries such as United Kingdom, Italy, Malta, etc. 
 We have selected the Spike protein and highlighted the mutation A222V which appeared in Spain during the Summer 2020.
  
-Here we show the 'Compare' screen of VirusViz, a comparative representation of the variants’ distributions in different groups of the observed population
+Here we show the 'Compare' screen of VirusLab, a comparative representation of the variants’ distributions in different groups of the observed population
 
 
  <p align="center">
-<img src="images/compare.png" width="850">
+<img src="images/compare-new.png" width="850">
 </p>
