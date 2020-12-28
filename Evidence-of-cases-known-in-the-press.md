@@ -16,7 +16,7 @@ We created groups according to:
 First, we observed the difference in amount of nucleotide mutations after summer.
 
 <p align="center">
-<img src="images/examples/3.png" width="1000">
+<img src="images/examples/3_new.png" width="1000">
 </p>
 
 Then, as [Hodcroft et al, 2020.](https://doi.org/10.1101/2020.10.25.20219063)
@@ -28,14 +28,14 @@ while sequences collected during summer had no occurrence of mutations in the 22
 and sequenced collected before summer only had 1 occurrence but with a different substitution (A to S, instead of A to V).
 
 <p align="center">
-<img src="images/examples/3b.png" width="1000">
+<img src="images/examples/3b_new.png" width="1000">
 </p>
 
 We observed the distributions of Spike mutations also comparing three tracks representing different areas of Italy.
 The A222V mutation is more present in sequences collected in the south of Italy than in central or northern Italy.
 
 <p align="center">
-<img src="images/examples/3c.png" width="1000">
+<img src="images/examples/3c_new.png" width="1000">
 </p>
 
 
