@@ -15,9 +15,9 @@ Besides representing a default graph (bars are in black), the user may highlight
 
 In this case the highlighted bars are in red while other ones are in grey. See in the following figure where red bars represent all the C to T mutations.
  
-Here we show the 'Distribution' screen of VirusViz, a visual representation of the variants’ distribution in the uploaded sequences 
+Here we show the 'Distribution' screen of VirusLab, a visual representation of the variants’ distribution in the uploaded sequences 
 
  <p align="center">
-<img src="images/distribution.png" width="850">
+<img src="images/distribution-new.png" width="850">
 </p>
 
