@@ -9,7 +9,7 @@ the user has two choices:
 </p>
 
 
-## Import your FASTQ files
+### Import your FASTQ files
 
 The Raw Data Analysis pipeline is not standard, as it must be performed according to the sequencing technology available at the sequencing station (i.e Illumina, Nanopore, PacBio); in many cases this step is not required as the user can provide FASTA sequences directly as input. For pilot cases, we develop a prototype pipeline applicable to Illumina raw data, the most widespread technology currently for the sequencing of genomic data.  
 
@@ -18,7 +18,7 @@ We strongly suggest to provide also an email to be notified once the process fin
 This process may require long time according to the size and complexity of the submitted sample.
 
 
-## Import your FASTA sequences
+### Import your FASTA sequences
 
 The user may select two files, following the formatting guidelines provided in the interface: 
 * one multi-FASTA file: where headers are of the form >[sequence_id] (e.g., >MW255832.1) and sequences are appended one after the other.
@@ -31,6 +31,12 @@ The user may select two files, following the formatting guidelines provided in t
 <img src="images/viruslab-loading-fasta.png" width="550">
 </p>
 
+The user may choose to process sequences belonging to different kinds of viruses. For now we support a list of 13 viruses, each identified by its [taxonomy id on NCBI](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi).
+
+<p align="center">
+<img src="images/taxonomy.png" width="350">
+</p>
+ 
 As processing may take a long time, a waiting screen is shown; here the user may provide her email address to be notified when the process is completed, or simply save the URL in her bookmarks/notes for later check.
 
 <p align="center">
