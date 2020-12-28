@@ -8,7 +8,7 @@ The population report allows to get a general overview of a group of sequences. 
 with effects documented in literature.
 
  <p align="center">
-<img src="images/population-new.png" width="700">
+<img src="images/population-new.png" width="600">
 </p>
 
 Tables can be searched using practical free text search box 
