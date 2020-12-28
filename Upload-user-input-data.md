@@ -40,7 +40,7 @@ The user may choose to process sequences belonging to different kinds of viruses
 As processing may take a long time, a waiting screen is shown; here the user may provide her email address to be notified when the process is completed, or simply save the URL in her bookmarks/notes for later check.
 
 <p align="center">
-<img src="images/loading-fasta.png" width="550">
+<img src="images/loadingfasta.png" width="550">
 </p>
  
 
