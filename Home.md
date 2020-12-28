@@ -63,10 +63,9 @@ Please use the menu on the top right corner of this WIKI home to navigate this d
 
 [VirusLab home page](VirusLab-home-page) explains the structure of the website, specifying the interactions that can be operated among the different screens.
 
-In [Demonstrative Examples](Demonstrative-Examples) 
-we provide a **[Quick Walk-through Example](Quick-walk-through-example)** to make users confident with a simple interaction
-
-Then, to show the full power of VirusLab analysis, we provide several interesting examples in the section **[Evidence of cases known in the press](Evidence-of-cases-known-in-the-press)**
+In [Demonstrative Examples](Demonstrative-Examples) we provide 
+* a **[Quick Walk-through Example](Quick-walk-through-example)** to make users confident with a simple interaction.
+* several interesting examples in **[Evidence of cases known in the press](Evidence-of-cases-known-in-the-press)**, to show the full power of VirusLab analysis
 
 Please read our page [What we support](What-we-support) to learn more about browser compatibility and supported size of input.
 
