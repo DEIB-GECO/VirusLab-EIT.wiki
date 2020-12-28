@@ -7,13 +7,13 @@ This will download the file to your local machine, in the default folder of down
 Once [http://genomic.deib.polimi.it/viruslab/](http://genomic.deib.polimi.it/viruslab/) is accessed, you can upload the example previously downloaded on you machine, by clicking on the button on the top right corner as indicated  in the figure.
 
 <p align="center">
-<img src="images/examples/demo1.png" width="400">
+<img src="images/examples/open.png" width="400">
 </p>
 
 We then access the home page that informs on the number of contained sequences (28) and groups (6) and on the available functions of VirusLab.
 
 <p align="center">
-<img src="images/examples/demo2.png" width="600">
+<img src="images/examples/viruslab-home.png" width="600">
 </p>
 
 We first click on **Manage Groups**. Here we can see that six groups have already been defined during a previous use of this dataset (which was then saved in the form aof a _JSON-session_).
