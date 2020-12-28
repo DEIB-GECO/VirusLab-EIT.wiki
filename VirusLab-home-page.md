@@ -7,7 +7,7 @@ Once the user has selected a population of interest, she accesses the home page,
 either user-defined or defined using sequences metadata
 
 <p align="center">
-<img src="images/home.png" width="550">
+<img src="images/viruslab-home.png" width="550">
 </p>
 
 

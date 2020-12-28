@@ -7,7 +7,7 @@ tourist going back to their home countries.
 This came out on newspapers of all European newspapers (e.g., [Corriere della Sera](https://www.corriere.it/salute/malattie_infettive/20_novembre_02/coronavirus-seconda-ondata-europea-partita-spagna-estate-05a70872-1d1a-11eb-96cf-67d3c6522771.shtml), [UV](https://www.uv.es/uvweb/uv-news/en/news/a-new-sars-cov-2-mutation-emerged-spain-summer-spread-europe-according-a-study-1285973304159/Novetat.html?id=1286151690236&plantilla=UV_Noticies/Page/TPGDetaillNews), [The Sun](https://www.thesun.co.uk/news/13492074/new-covid-strain-spreading-faster-than-dominant-one-spain/)), 
 and described in a preprint paper by [Hodcroft et al, 2020.](https://doi.org/10.1101/2020.10.25.20219063).
 
-We were interested in confirming this happening in our own country, Italy. Thus we prepared a dataset of 160 recent cases uploaded from Italian sequencing centers (this can be done by any user by submitting FASTA + csv files to the dedicated endpoint http://genomic.deib.polimi.it/virusviz/static/#!/fasta, see how to upload user data [here](https://github.com/DEIB-GECO/VirusViz/wiki/Upload-user-input-data)).
+We were interested in confirming this happening in our own country, Italy. Thus we prepared a dataset of 160 recent cases uploaded from Italian sequencing centers (this can be done by any user by submitting FASTA + csv files to the dedicated endpoint http://genomic.deib.polimi.it/viruslab/static/#!/fasta, see how to upload user data [here](Upload-user-input-data)).
 
 We created groups according to:
 * a time-based partition: before summer (February through May), mid summer (June through August), and after summer (September through November)
@@ -16,7 +16,7 @@ We created groups according to:
 First, we observed the difference in amount of nucleotide mutations after summer.
 
 <p align="center">
-<img src="images/examples/3.png" width="1000">
+<img src="images/examples/3_new.png" width="1000">
 </p>
 
 Then, as [Hodcroft et al, 2020.](https://doi.org/10.1101/2020.10.25.20219063)
@@ -28,14 +28,14 @@ while sequences collected during summer had no occurrence of mutations in the 22
 and sequenced collected before summer only had 1 occurrence but with a different substitution (A to S, instead of A to V).
 
 <p align="center">
-<img src="images/examples/3b.png" width="1000">
+<img src="images/examples/3b_new.png" width="1000">
 </p>
 
 We observed the distributions of Spike mutations also comparing three tracks representing different areas of Italy.
 The A222V mutation is more present in sequences collected in the south of Italy than in central or northern Italy.
 
 <p align="center">
-<img src="images/examples/3c.png" width="1000">
+<img src="images/examples/3c_new.png" width="1000">
 </p>
 
 
@@ -58,7 +58,7 @@ and the infection in Denmark of the minks species "Neovison vison" in November (
 We focused on the second case and retrieved data from ViruSurf_GISAID for humans in Denmark from October onwards; we got 6239 sequences: 
 ``country: ["denmark"], collection_date: {"min_val":"2020-10-01","max_val":null,"is_null":false}, host_taxon_name: ["homo sapiens"]``
 Then, we manually uploaded 173 sequences of "Neovison vison" also coming from Denmark in the time span 1-23 November.
-Finally we merged the two projects (learn how to merge [here](https://github.com/DEIB-GECO/VirusViz/wiki/Session-management#merge-two-projects)) obtaining a final project of 6412 sequences.
+Finally we merged the two projects (learn how to merge [here](Session-management#merge-two-projects)) obtaining a final project of 6412 sequences.
 
 In this project we created 4 groups:
 
@@ -99,16 +99,16 @@ Specifically, it presents the following mutations:
 * deletion H69-
 * deletion V70-
 
-On Virusurf_GISAID we retrieved 35181 sequences by performing the following search session: 
+On ViruSurf_GISAID we retrieved 35181 sequences by performing the following search session: 
 ``country: ["united kingdom"], collection_date: {"min_val":"2020-10-15","max_val":"2020-12-15","is_null":false}, region: ["england"]`` 
 
-On VirusViz we prepared four groups, each containing sequences in two weeks (starting from mid October, through mid December)
+On VirusLab we prepared four groups, each containing sequences in two weeks (starting from mid October, through mid December)
 
 <p align="center">
 <img src="images/examples/uk-strain-2.png" width="1000">
 </p>
 
-We then used the Compare screen of VirusViz to observe 
+We then used the Compare screen of VirusLab to observe 
 First, we observed the behavior of the N501Y mutation in the Spike protein. There is an increasing tread from the 
 second half of October (less than 1% of available sequences present the mutation), 
 to the first half of November (4% of available sequences present the mutation), 
@@ -142,4 +142,4 @@ They illustrate the spreading of mutations of a supposedly new (virulent) cluste
 </p>
 
 
-This kind of analysis could be repeated by accessing data directly from COG-UK and processing the FASTA in [our dedicated endpoint](http://genomic.deib.polimi.it/virusviz/static/#!/fasta) (read more at [Upload user input data](Upload-user-input-data) section).
+This kind of analysis could be repeated by accessing data directly from COG-UK and processing the FASTA in [our dedicated endpoint](http://genomic.deib.polimi.it/viruslab/static/#!/fasta) (read more at [Upload user input data](Upload-user-input-data) section).

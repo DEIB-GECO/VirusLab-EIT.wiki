@@ -1,9 +1,9 @@
-In VirusViz we keep track of variants that are known in the recent literature.
+In VirusLab we keep track of variants that are known in the recent literature.
 For now this manual curated list is only available for SARS-CoV-2 but we commit to do it for other viruses in the future.
 
 Recently, a rich variety of papers were published (or only submitted as preprints) claiming particular effects of amino acid variants, such as lower or higher disease severity, fatality rate, infectivity, protein_stability, sensitivity to convalescent sera or monoclonal antibodies, viral transmission.
 
-For each annotation of mutation with its effected we provide links to the publications that are claiming this result. In some cases effects provided by papers are contrasting or different in their significance. We suggest to consider these claims only after reading the publications and evaluating their methods. A number of reported results are still under submissions as preprint, so should not be considered as final results. We here report the current state of the list, which we call Knowledge Base in VirusViz.
+For each annotation of mutation with its effected we provide links to the publications that are claiming this result. In some cases effects provided by papers are contrasting or different in their significance. We suggest to consider these claims only after reading the publications and evaluating their methods. A number of reported results are still under submissions as preprint, so should not be considered as final results. We here report the current state of the list, which we call Knowledge Base in VirusLab.
 It is available for selection of particular amino acid variants both for the creation of particular [Groups](Groups) and for highlighting specific mutations in the [Distribution](Distribution) and [Compare](Compare) screens.
 
 

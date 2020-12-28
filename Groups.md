@@ -6,10 +6,10 @@ For this purpose, the user can use three kinds of filters:
     * from a list of interesting variants, with effects documented in literature (e.g., about virulence and disease severity)
 * On nucleotide variants from a list of all possible available changes that can occur in the virus species full nucleotide chain
  
-Here we show the 'Groups' screen of VirusViz, for the definition of sub-population of interest of the user.
+Here we show the 'Groups' screen of VirusLab, for the definition of sub-population of interest of the user.
 
  <p align="center">
-<img src="images/groups.png" width="850">
+<img src="images/groups_new.png" width="850">
 </p>
 
 
