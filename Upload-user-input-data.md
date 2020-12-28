@@ -5,7 +5,7 @@ the user has two choices:
 1. Upload and process user-uploaded consensus sequence data (FASTA) with corresponding metadata 
 
 <p align="center">
-<img src="images/viruslab-loading.png" width="550">
+<img src="images/viruslab_loading.png" width="550">
 </p>
 
 
@@ -28,7 +28,7 @@ The user may select two files, following the formatting guidelines provided in t
     * string fields do not support comma as a separator (alternatives can be used, e.g., "+", "-", "|", ";" etc.)
  
 <p align="center">
-<img src="images/viruslab-loading-fasta.png" width="550">
+<img src="images/viruslab_loading-fasta.png" width="550">
 </p>
 
 The user may choose to process sequences belonging to different kinds of viruses. For now we support a list of 13 viruses, each identified by its [taxonomy id on NCBI](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi).

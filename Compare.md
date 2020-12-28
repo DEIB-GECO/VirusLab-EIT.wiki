@@ -15,3 +15,16 @@ Here we show the 'Compare' screen of VirusLab, a comparative representation of t
  <p align="center">
 <img src="images/compare-new.png" width="850">
 </p>
+
+
+Note that we have added two advanced features:
+* To only show variants that appear in up to a certain user-defined percentage of the sample
+* To change the range represented in the Y-axis of the tracks. The default maximum value represented on the Y-axis is the **number of sequences represented in that group** (equal to the number in parenthesis indicated after the name of the track);  the user can instead select to set the **most present variant** count as such maximum value on the track. 
+
+In the figure below, for example, we are only showing bars of variants present in less than 84% of the sample.
+In addition, we chose the "most present variant" as the maximum value on the Y-axis. 
+As a result, in the Serbia track, with a total of 3 sequences, we only show one variant that is present in one sequence (33%), while we hide other variants (e.g., the famous D614G) that are presente in all sequences (percentage 100%).
+
+ <p align="center">
+<img src="images/new-feature.png" width="850">
+</p>
