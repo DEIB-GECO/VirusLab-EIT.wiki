@@ -8,7 +8,7 @@
 
 ```diff
 - Browser preference -
- Due to the memory usage limitations imposed by this browser, VirusViz may not work with big input datasets and example projects. If you experience problems, we advice to switch to Firefox or Safari. 
+ Due to the memory usage limitations imposed by this browser, VirusLab may not work with big input datasets and example projects. If you experience problems, we advice to switch to Firefox or Safari. 
 ```
 
 ```diff
