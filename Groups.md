@@ -9,7 +9,7 @@ For this purpose, the user can use three kinds of filters:
 Here we show the 'Groups' screen of VirusLab, for the definition of sub-population of interest of the user.
 
  <p align="center">
-<img src="images/groups_new.png" width="850">
+<img src="images/groups-new.png" width="850">
 </p>
 
 
