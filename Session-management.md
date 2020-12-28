@@ -1,20 +1,20 @@
 ### Upload an existing project
 
 <p align="center">
-<img src="images/open1.png" width="600">
+<img src="images/open.png" width="600">
 </p>
 
 
 ### Save project
 
 <p align="center">
-<img src="images/save1.png" width="600">
+<img src="images/save.png" width="600">
 </p>
 
 ### Close project (return to VirusViz home)
 
 <p align="center">
-<img src="images/close1.png" width="600">
+<img src="images/close.png" width="600">
 </p>
 
 
@@ -25,7 +25,7 @@ Once a project is open, it can be merged with an existing one.
 We press Merge on the top right corner of the page. 
 
 <p align="center">
-<img src="images/merge1.png" width="600">
+<img src="images/merge.png" width="600">
 </p>
 
 Then select a project (with json or json.gz extension) from the local file system.

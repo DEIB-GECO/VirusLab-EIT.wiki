@@ -1,10 +1,5 @@
-[**VirusViz**](http://genomic.deib.polimi.it/virusviz/) is a Web Server for analyzing viral sequences and visualizing and their variants and characteristics.
+[**VirusLab**](http://genomic.deib.polimi.it/viruslab/) is a Web Server for analyzing viral sequences and visualizing and their variants and characteristics.
 Welcome to the Wiki Page of our project!
-
-```diff
-- See our PDF of figures for the Nucleic Acids Research Web Server Issue submission -
-```
-**[Click HERE to open the file](https://www.dropbox.com/s/okr6289flldf92p/VirusVizPDF.pdf?dl=0)**
 
 ### Which need are we addressing?
 The pandemic outbreak of the coronavirus disease COVID-19, caused by the virus species SARS-CoV2, has created unprecedented 
@@ -24,13 +19,13 @@ In April 2020 we proposed the [Viral Conceptual Model (VCM)](https://doi.org/10.
 which was developed by interviewing a variety of experts of the various aspects of virus research (including clinicians,  
 epidemiological experts, drug and vaccine developers). 
 In August 2020 we produced the corresponding integrated and curated database [ViruSurf](https://doi.org/10.1093/nar/gkaa846) [http://geco.deib.polimi.it/virusurf/](http://geco.deib.polimi.it/virusurf/), which integrates viral sequences from NCBI GenBank, RefSeq, COG-UK, NMDC and has a special endpoint for data deposited into GISAID [http://geco.deib.polimi.it/virusurf_gisaid/](http://geco.deib.polimi.it/virusurf_gisaid/).
-At the end of this year, we are now proposing VirusViz [http://genomic.deib.polimi.it/virusviz/](http://genomic.deib.polimi.it/virusviz/), 
+At the end of this year, we are now proposing VirusLab [http://genomic.deib.polimi.it/viruslab/](http://genomic.deib.polimi.it/viruslab/), 
 an instrument to analyze, visualize and inspect viral variants over populations and sub-populations of interest.
  
 
 ### What are the assets and novelties of our Web Server?
 For many different virus species (now including SARS-CoV-2, SARS-CoV-1, MERS, Dengue, and Ebola),
-VirusViz Web Server allows to load viral sequences with their metadata 
+VirusLab Web Server allows to load viral sequences with their metadata 
 and to inspecting their metadata, variants and salient characteristics in 
 friendly visualization screens 
 also providing insights on the comparative distributions of different sub-populations.
@@ -41,20 +36,16 @@ based on the concept of _JSON-session_,
 which allows the user to download and resume sessions as simple JSON files, 
 possibly merging the populations of different sessions into a single one. 
 
-The main inputs of VirusViz are:
+The main inputs of VirusLab are:
+- user-input raw sequence files (in FASTQ), plus corresponding metadata in CSV format, for SARS-CoV-2
 - user-input FASTA files (plus corresponding metadata in CSV format) for a variety of different viruses (SARS-CoV-2, SARS-CoV, MERS-CoV, Dengue and Ebola are currently supported);
 - a repository of pre-loaded JSON files that are provided to the user (representing interesting populations from NCBI/COG-UK/GISAID data)
 - any application that can produce a _JSON-session_ correctly formatted file (we provide documentation on how the JSON-session is formed in [Upload JSON](Upload-JSON) page)
 
-VirusViz can also be used as an interface to other systems of the same suite, 
-all of which can build the appropriate JSON-session needed from VirusViz:
+VirusLab can also be used as an interface to other systems of the same suite, 
+all of which can build the appropriate JSON-session needed from VirusLab:
 - Ready to use: [ViruSurf](http://geco.deib.polimi.it/virusurf/);
-- Ready to use: [ViruSurf_GISAID](http://geco.deib.polimi.it/virusurf_gisaid/);
-- To appear soon: VirusEpi, i.e., a service for searching, quantifying and evaluating mutations over 
-ranges of viral genomes, specifically corresponding to candidate epitopes.
-
-<!--- To appear soon: VirusLab, i.e., a service for users to upload their own sequences as FASTA files, in order for 
-fast processing and import within VirusViz-->
+- Ready to use: [ViruSurf_GISAID](http://geco.deib.polimi.it/virusurf_gisaid/)
 
 As an additional point, for SARS-CoV-2 virus we can highlight interesting mutations 
 as collected into a [Knowledge Base](Knowledge-Base) that matches amino acid mutations 
@@ -68,19 +59,13 @@ Please use the menu on the top right corner of this WIKI home to navigate this d
 <img src="images/menu.png" width="250">
 </p>
 
-[Input Management](Input-management) addresses all the ways that can be employed to upload (or select) data to be analyzed with VirusViz.
+[Input Management](Input-management) addresses all the ways that can be employed to upload (or select) data to be analyzed with VirusLab.
 
-[VirusViz home page](VirusViz-home-page) explains the structure of the website, specifying the interactions that can be operated among the different screens.
+[VirusLab home page](VirusLab-home-page) explains the structure of the website, specifying the interactions that can be operated among the different screens.
 
-In [Demonstrative Examples](Demonstrative-Examples) 
-we provide:
-* a **[Quick Walk-through Example](Quick-walk-through-example)** to make users confident with a simple interaction
-
-Then, to show the full power of VirusViz analysis, we provide several interesting examples in the following sections:
-* [Evidence of cases known in the press](Evidence-of-cases-known-in-the-press)
-* [Analysis of interesting mutations](Analysis-of-interesting-mutations)
-* [Co-occurrence of mutations](Co-occurrence-of-mutations)
-* [Different viral species](Different-viral-species)
+In [Demonstrative Examples](Demonstrative-Examples) we provide 
+* a **[Quick Walk-through Example](Quick-walk-through-example)** to make users confident with a simple interaction.
+* several interesting examples in **[Evidence of cases known in the press](Evidence-of-cases-known-in-the-press)**, to show the full power of VirusLab analysis
 
 Please read our page [What we support](What-we-support) to learn more about browser compatibility and supported size of input.
 
@@ -88,9 +73,8 @@ Please read our page [What we support](What-we-support) to learn more about brow
 ```diff
 - Please be aware! -
 Due to the memory usage limitations imposed by this Chrome and Edge browsers,
-VirusViz may not work with big input datasets and example projects. 
+VirusLab may not work with big input datasets and example projects. 
 We strongly advice to switch to Firefox or Safari.
 ```
 
-Full disclosure of all third party tools used within VirusViz is made in [External software](External-software) page.
-We deeply thank the developers of those tools for their contribution to the community.
+
