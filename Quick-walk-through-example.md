@@ -1,16 +1,16 @@
-In this page we provide a quick walk-through example to make users confident with the simple interaction of VirusViz. 
+In this page we provide a quick walk-through example to make users confident with the simple interaction of VirusLab. 
 
 The used example _JSON-session_ can be accessed by copying the following string
 ```http://genomic.elet.polimi.it/ftp/virusviz/demonstrative_example.json.gz``` to another tab of your browser.
 This will download the file to your local machine, in the default folder of downloads.
 
-Once [http://genomic.deib.polimi.it/virusviz/](http://genomic.deib.polimi.it/virusviz/) is accessed, you can upload the example previously downloaded on you machine, by clicking on the button on the top right corner as indicated  in the figure.
+Once [http://genomic.deib.polimi.it/viruslab/](http://genomic.deib.polimi.it/viruslab/) is accessed, you can upload the example previously downloaded on you machine, by clicking on the button on the top right corner as indicated  in the figure.
 
 <p align="center">
 <img src="images/examples/demo1.png" width="400">
 </p>
 
-We then access the home page that informs on the number of contained sequences (28) and groups (6) and on the available functions of VirusViz.
+We then access the home page that informs on the number of contained sequences (28) and groups (6) and on the available functions of VirusLab.
 
 <p align="center">
 <img src="images/examples/demo2.png" width="600">
@@ -61,7 +61,7 @@ If the Metadata "+" buttons are clicked, the metadata section is expanded.
 <img src="images/examples/demo7.png" width="500">
 </p>
 
-After the Metadata section, we have a number of meaningful columns, indicating the number of nucleotide variants, of amino acid variants, of variants from the Knowledge Base, the number of sequences that are closest to the one in the row (extracted from the ones available on public databases). Finally you can request to compute the sequences that are closest to one within the VirusViz project that is being inspected.
+After the Metadata section, we have a number of meaningful columns, indicating the number of nucleotide variants, of amino acid variants, of variants from the Knowledge Base, the number of sequences that are closest to the one in the row (extracted from the ones available on public databases). Finally you can request to compute the sequences that are closest to one within the VirusLab project that is being inspected.
 Each number is a clickable button that leads to the list of corresponding information. 
 
 <p align="center">
