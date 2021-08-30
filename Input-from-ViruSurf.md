@@ -1,19 +1,19 @@
 [ViruSurf](http://geco.deib.polimi.it/virusurf/) is an integrated database search server for virus sequences and their variants (on the nucleotide and amino acid level). 
 
-A complete documentation (that holds for both systems) is provided [HERE](https://github.com/DEIB-GECO/vue-metadata/wiki).
+A complete documentation is provided [HERE](https://github.com/DEIB-GECO/vue-metadata/wiki).
 
 The web interface enables expressing complex search queries in a simple way; arbitrary search queries can freely combine conditions on attributes from drop-down menus expressing metadata attributes and their values.
 
 For example here we are filling the field of Country with multiple values (accepted as a disjunctive conditions).
 
 <p align="center">
-<img src="images/virusurf_gisaid_input.png" width="650">
+<img src="images/virusurf_input.png" width="650">
 </p>
 
 Here we are filling the collection date field, using a calendar mask, to select starting and ending dates of a time period to be considered.
 
 <p align="center">
-<img src="images/virusurf_gisaid_date.png" width="650">
+<img src="images/virusurf_date.png" width="650">
 </p>
 
 The user may also choose particular filters on amino acid variants or nucleotide variants.
