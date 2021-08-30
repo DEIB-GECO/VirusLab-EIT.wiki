@@ -14,7 +14,10 @@
     * [Compare groups](Compare)
 * Demonstrative Examples
     * [Quick walk-through example](Quick-walk-through-example)
-    * [Evidence of cases known in the press](Evidence-of-cases-known-in-the-press)
+    * [Use case 1](Manuscript-examples)
+    * [Use cases 2-3-4](Supplementary-material-examples)
+    * [Other examples](Other-examples)
+    * [Different viral species](Different-viral-species)
 * [What we support](What-we-support)
 * [External software](External-software)
 
