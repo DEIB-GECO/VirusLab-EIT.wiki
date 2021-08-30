@@ -18,7 +18,7 @@ we have been able to rapidly design corresponding systems for the domain of vira
 In April 2020 we proposed the [Viral Conceptual Model (VCM)](https://doi.org/10.1007/978-3-030-62522-1_29), 
 which was developed by interviewing a variety of experts of the various aspects of virus research (including clinicians,  
 epidemiological experts, drug and vaccine developers). 
-In August 2020 we produced the corresponding integrated and curated database [ViruSurf](https://doi.org/10.1093/nar/gkaa846) [http://geco.deib.polimi.it/virusurf/](http://geco.deib.polimi.it/virusurf/), which integrates viral sequences from NCBI GenBank, RefSeq, COG-UK, NMDC and has a special endpoint for data deposited into GISAID [http://geco.deib.polimi.it/virusurf_gisaid/](http://geco.deib.polimi.it/virusurf_gisaid/).
+In August 2020 we produced the corresponding integrated and curated database [ViruSurf](https://doi.org/10.1093/nar/gkaa846) [http://gmql.eu/virusurf/](http://gmql.eu/virusurf/), which integrates viral sequences from NCBI GenBank, RefSeq, COG-UK, NMDC.
 At the end of this year, we are now proposing VirusLab [http://genomic.deib.polimi.it/viruslab/](http://genomic.deib.polimi.it/viruslab/), 
 an instrument to analyze, visualize and inspect viral variants over populations and sub-populations of interest.
  
@@ -44,8 +44,8 @@ The main inputs of VirusLab are:
 
 VirusLab can also be used as an interface to other systems of the same suite, 
 all of which can build the appropriate JSON-session needed from VirusLab:
-- Ready to use: [ViruSurf](http://geco.deib.polimi.it/virusurf/);
-- Ready to use: [ViruSurf_GISAID](http://geco.deib.polimi.it/virusurf_gisaid/)
+- Ready to use: [ViruSurf](http://gmql.eu/virusurf/);
+- Ready to use: [ViruSurf_GISAID](http://gmql.eu/virusurf_gisaid/)
 
 As an additional point, for SARS-CoV-2 virus we can highlight interesting mutations 
 as collected into a [Knowledge Base](Knowledge-Base) that matches amino acid mutations 
