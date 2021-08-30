@@ -53,13 +53,13 @@ Used projects:
 
 The first dataset is retrieved from ViruSurf using the same query of the [Running example](Manuscript-examples#manuscript-running-example).
 
-Then, we simulate a scenario in which a user provides novel sequences to be analyzed within VirusViz. 
+Then, we simulate a scenario in which a user provides novel sequences to be analyzed within VirusLab. 
 To this end, we selected from [NCBI Virus portal](https://www.ncbi.nlm.nih.gov/labs/virus/vssi/#/virus?SeqType_s=Nucleotide&VirusLineage_ss=Severe%20acute%20respiratory%20syndrome%20coronavirus%202,%20taxid:2697049)
 36 sequences submitted on February 16-17 from four US States. 
 We thus prepared the two following files:
 * <a id="raw-url" href="https://github.com/DEIB-GECO/VirusViz/blob/main/user-36sequences.fasta?raw=true">[user-36sequences.fasta]</a>
 * <a id="raw-url" href="https://github.com/DEIB-GECO/VirusViz/blob/main/user-36sequences.csv?raw=true">[user-36sequences.csv]</a>
-that were processed with the [VirusViz pipeline](http://genomic.deib.polimi.it/virusviz/static/#!/fasta) for a processing time that may take from 30 minutes up to one hour depending on the current load of our servers.
+that were processed with the [VirusLab pipeline](http://viruslab.quantiaconsulting.com/viruslab/static/#!/fasta) for a processing time that may take from 30 minutes up to one hour depending on the current load of our servers.
 
 When ready, the project can be saved on the local machine, e.g., with name `usa_4states_feb21_user`.
 

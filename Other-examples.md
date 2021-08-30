@@ -47,7 +47,7 @@ From ViruSurf we produce the set of sequences that meet these requirements:
 * From the metadata search: `` taxon_name: ["severe acute respiratory syndrome coronavirus 2"], is_complete: [true]``
 * From the Nucleotide variant search: ``sequence_original: ["c"], sequence_alternative: ["y"], start_original: {"min_val":8782,"max_val":8782}'' and ``sequence_original: ["t"], sequence_alternative: ["y"], start_original: {"min_val":28144,"max_val":28144}``
 
-The result includes only 5 sequences. With VirusViz, we observe the distribution of nucleotide variants in these 5 sequences and observe that 
+The result includes only 5 sequences. With VirusLab, we observe the distribution of nucleotide variants in these 5 sequences and observe that 
 other C->Y mutations appear in:
 * position 3037 (four sequences) 
 * position 14408 (three sequences)

@@ -7,7 +7,7 @@ Shortly after, the variant was better defined as a wider set of co-occurring ami
 
 To reproduce the growth of this variant, on May 2nd, 2021 we retrieved from ViruSurf 64850 good quality sequences (we set a condition forcing the number of unknown nucleotides to be < 5%), collected in the United Kingdom from mid-October until mid-December. 
 
-On VirusViz, we then prepared four groups, each containing sequences collected in a two-week period (second half of October, first and second half of November, first half of December), and opened the four groups on the [Group comparison](Group-comparison) page on the full Spike protein, so to observe the behavior of the N501Y amino acid change. 
+On VirusLab, we then prepared four groups, each containing sequences collected in a two-week period (second half of October, first and second half of November, first half of December), and opened the four groups on the [Group comparison](Group-comparison) page on the full Spike protein, so to observe the behavior of the N501Y amino acid change. 
 As shown in the figure below, we noted a clear increase, from the 
 second half of October (1% of available sequences present the mutation), 
 to the first half of November (5% of available sequences present the mutation), 
@@ -21,7 +21,7 @@ They correspond to amino-acid changes of the UK variant, which have now become w
 </p>
 
 
-Then, on VirusViz, we also observed the overall distribution during this two-month period in England, Wales, and Scotland reported as three different regions of the UK country. We built three groups by a metadata selection on the `region' metadata attribute; the comparison shown in the figure below indicates that the change was most present in England (44%) than in Scotland (10%) and Wales (6%).  
+Then, on VirusLab, we also observed the overall distribution during this two-month period in England, Wales, and Scotland reported as three different regions of the UK country. We built three groups by a metadata selection on the region' metadata attribute; the comparison shown in the figure below indicates that the change was most present in England (44%) than in Scotland (10%) and Wales (6%).
 
 <p align="center">
 <img src="images/uk-suppl2.png" width="800">
@@ -48,7 +48,7 @@ and has been designated as CAL.20C, or 20C/S:452R (according to [NextStrain](htt
 To reproduce the growth of this variant, on May 2nd, 2021 we retrieved from ViruSurf 25436 sequences,
 collected in California from November 2020 until February 2021. 
 We then built four separate groups, one for each month in the given period, and compared their variant distributions. The region highlighted in blue, one of the predefined regions in the [Region definition](Region-definition) page, indicates amino acid changes that represent the variant for the three proteins Spike, NSP9, and NSP13. 
-In the figure below we can appreciate the result from VirusViz for the Spike protein (positions 13, 152, and 452).
+In the figure below we can appreciate the result from VirusLab for the Spike protein (positions 13, 152, and 452).
 
 <p align="center">
 <img src="images/cali-spike.png" width="800">
@@ -74,7 +74,7 @@ In the figure below we see the results for NSP13 (position 206).
 Used project: <a id="raw-url" href="https://github.com/DEIB-GECO/VirusViz/blob/main/ny_comparisons.json.gz?raw=true">[ny_comparisons]</a>
 
 
-From the [CDC Variant Report](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/variant-surveillance/variant-info.html) updated on May 5th, 2021 we learn that a novel variant, namely B.1.526, has become "of interest", as it is increasing its presence. This has been informally called "New York variant", as it was first detected in this US state. With VirusViz we confirmed this increased presence: on May 2nd, 2021 we downloaded 3918 sequences from ViruSurf collected in New York State.
+From the [CDC Variant Report](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/variant-surveillance/variant-info.html) updated on May 5th, 2021 we learn that a novel variant, namely B.1.526, has become "of interest", as it is increasing its presence. This has been informally called "New York variant", as it was first detected in this US state. With VirusLab we confirmed this increased presence: on May 2nd, 2021 we downloaded 3918 sequences from ViruSurf collected in New York State.
 First, we used the [Group comparison](Group-comparison) functionality by grouping all the retrieved sequences according to their 'lineage' metadata attribute. 
 In the figure below, we show those lineages with the highest number of occurrences in the full population of sequences; note that lineages B.1.1.7 (UK, marked with a green rectangle) and B.1.429/B.1.427 (California, marked with a blue rectangle) are present, but also note lineages B.1.526, B.1.526.1, and B.1.526.2 (red rectangle), which are collectively the most numerous.
 
