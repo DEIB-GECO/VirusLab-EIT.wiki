@@ -17,7 +17,7 @@ Limit of user uploaded sequences at one time: 50
 ```
 
 ```diff
-- Suggested limit of sequences from ViruSurf/VirusSurf_GISAID-
+- Suggested limit of sequences from ViruSurf -
 Limit of user uploaded sequences at one time: 1500 (on Firefox/Safari), 300 (on Chrome/Edge)
 ```
 
