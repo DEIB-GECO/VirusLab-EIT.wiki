@@ -3,7 +3,7 @@
 Used project: <a id="raw-url" href="https://github.com/DEIB-GECO/VirusViz/blob/main/usa_6states_nov20_jan21.json.gz?raw=true">[usa_6states_nov20_jan21]</a>
 
 
-From [ViruSurf](http://geco.deib.polimi.it/virusurf/), we extracted a project of 2695 sequences with the following query:
+From [ViruSurf](http://gmql.eu/virusurf/), we extracted a project of 2695 sequences with the following query:
 `taxon_name: ["severe acute respiratory syndrome coronavirus 2"], country: ["usa"], region: ["california","florida","wisconsin","massachusetts","maryland","washington"], submission_date: {"min_val":"2020-11-25","max_val":"2021-01-29","is_null":false}, collection_date: {"min_val":"2020-11-01","max_val":"2021-01-15","is_null":false}`.
 Please note that the ViruSurf DB is periodically updated, therefore the number of results of queries, repeated at different time points may slightly change.
 
