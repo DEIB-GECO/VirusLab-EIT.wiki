@@ -1,8 +1,6 @@
 In this page we provide a quick walk-through example to make users confident with the simple interaction of VirusLab. 
 
-The used example _JSON-session_ can be accessed by copying the following string
-```http://genomic.elet.polimi.it/ftp/virusviz/demonstrative_example.json.gz``` to another tab of your browser.
-This will download the file to your local machine, in the default folder of downloads.
+The used example JSON project can be downloaded <a id="raw-url" href="https://github.com/DEIB-GECO/VirusViz/blob/main/demonstrative_example.json.gz?raw=true">HERE</a> (this link will download the file to your local machine, in the default folder of downloads).
 
 Once [http://genomic.deib.polimi.it/viruslab/](http://genomic.deib.polimi.it/viruslab/) is accessed, you can upload the example previously downloaded on you machine, by clicking on the button on the top right corner as indicated  in the figure.
 
