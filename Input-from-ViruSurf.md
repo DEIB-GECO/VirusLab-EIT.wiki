@@ -1,4 +1,4 @@
-[ViruSurf](http://geco.deib.polimi.it/virusurf/) is an integrated database search server for virus sequences and their variants (on the nucleotide and amino acid level). 
+[ViruSurf](http://gmql.eu/virusurf/) is an integrated database search server for virus sequences and their variants (on the nucleotide and amino acid level). 
 
 A complete documentation is provided [HERE](https://github.com/DEIB-GECO/vue-metadata/wiki).
 
