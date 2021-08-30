@@ -39,13 +39,11 @@ possibly merging the populations of different sessions into a single one.
 The main inputs of VirusLab are:
 - user-input raw sequence files (in FASTQ), plus corresponding metadata in CSV format, for SARS-CoV-2
 - user-input FASTA files (plus corresponding metadata in CSV format) for a variety of different viruses (SARS-CoV-2, SARS-CoV, MERS-CoV, Dengue and Ebola are currently supported);
-- a repository of pre-loaded JSON files that are provided to the user (representing interesting populations from NCBI/COG-UK/GISAID data)
+- a repository of pre-loaded JSON files that are provided to the user (representing interesting populations from NCBI/COG-UK)
 - any application that can produce a _JSON-session_ correctly formatted file (we provide documentation on how the JSON-session is formed in [Upload JSON](Upload-JSON) page)
 
 VirusLab can also be used as an interface to other systems of the same suite, 
-all of which can build the appropriate JSON-session needed from VirusLab:
-- Ready to use: [ViruSurf](http://gmql.eu/virusurf/);
-- Ready to use: [ViruSurf_GISAID](http://gmql.eu/virusurf_gisaid/)
+all of which can build the appropriate JSON-session needed from VirusLab. We now provide [ViruSurf](http://gmql.eu/virusurf/).
 
 As an additional point, for SARS-CoV-2 virus we can highlight interesting mutations 
 as collected into a [Knowledge Base](Knowledge-Base) that matches amino acid mutations 
